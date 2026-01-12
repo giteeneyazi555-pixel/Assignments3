@@ -1,0 +1,12 @@
+// models/book.model.js
+const mongoose = require("mongoose");
+
+const bookSchema = new mongoose.Schema({
+  title: { type: String, required: true },
+  author: { type: String, required: true },
+  pages: { type: Number },
+  publishedDate: { type: Date },
+  genre: { type: String }
+});
+
+module.exports = mongoose.model("Book", bookSchema);
